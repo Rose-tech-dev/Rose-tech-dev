@@ -1,3 +1,11 @@
+## Featured project: Attaché
+
+A student attachment and internship platform with separate student, employer, and institution workspaces, digital logbooks, supervisor signatures, and assessments.
+
+[Open the live application](https://attache-rose-tech-dev.netlify.app) · [Explore the source code](https://github.com/Rose-tech-dev/attache)
+
+---
+
 ## Hi, I am Rose👋
 # 💫 About Me:
 🔭 I’m currently working on web development projects, online platforms, and improving my programming skills<br><br>👯 I’m looking to collaborate on web development projects, tech startups, open-source projects, and innovative digital solutions<br><br>🤝 I’m looking for help with advanced Java concepts, and backend system design<br><br>🌱 I’m currently learning Java, Software Engineering, and modern web technologies<br><br>💬 Ask me about web development, online job platforms, freelancing, content moderation, tech tools, and student tech lif><br><br>⚡ Fun fact: I’m an IT student who loves ice skating and building ideas that turn into real products 🚀
