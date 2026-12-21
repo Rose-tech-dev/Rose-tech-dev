@@ -7,7 +7,7 @@ A student attachment and internship platform with separate student, employer, an
 
 ## Hi, I am Rose👋
 # 💫 About Me:
-Cybersecurity-focused IT student and software developer exploring security engineering, secure web applications, and cloud technologies. I build practical digital products and collaborate on security, open-source, and startup projects.
+Cybersecurity-focused researcher and software developer exploring security engineering, secure web applications, and cloud technologies. I build practical digital products and collaborate on security, open-source, and startup projects.
 # 🛡️ Cybersecurity & Security Tools:
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7.svg?style=for-the-badge&logo=wireshark&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94.svg?style=for-the-badge&logo=kalilinux&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-1A1A1A.svg?style=for-the-badge&logo=nmap&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633.svg?style=for-the-badge&logo=burpsuite&logoColor=white) ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E.svg?style=for-the-badge&logo=owasp&logoColor=white) ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD.svg?style=for-the-badge&logo=metasploit&logoColor=white) ![Ghidra](https://img.shields.io/badge/Ghidra-DC143C.svg?style=for-the-badge&logoColor=white)
 
